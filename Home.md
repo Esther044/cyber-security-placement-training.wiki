@@ -1,4 +1,4 @@
-Day - 1 Wireshark(capture the network traffic
+Day - 1 Wireshark(capture the network traffic)
 ![Screenshot 2024-07-15 141102](https://github.com/user-attachments/assets/765bc355-67a5-477a-baac-2b49add3f9e2)
 ![Screenshot 2024-07-15 141154](https://github.com/user-attachments/assets/473d17d5-b265-4825-91f9-67eee63315a5)
 ![Screenshot 2024-07-15 141239](https://github.com/user-attachments/assets/350023ff-4c17-42bd-b936-2c9bd3205e81)
