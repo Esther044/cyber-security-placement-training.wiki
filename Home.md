@@ -6,8 +6,8 @@ Day - 1 Wireshark(capture the network traffic)
 
  step 1 : Go to the browser and search text fire.net.
  step 2 : open the login page and enter the username and password.
- step 3 : Download the wireshark tool and select the option wifi.
+ step 3 : Download the wire shark tool and select the option wifi.
  step 4 : Go to the altoro page and sign in.
- step 5 : Then open the wieshark tool and stop the  running process by clicking the red button.
+ step 5 : Then open the wire shark tool and stop the  running process by clicking the red button.
  step 6 : search http and select the application we will see the result.
  step 7 : we will capture the username and password.
