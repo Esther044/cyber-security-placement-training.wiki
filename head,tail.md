@@ -1,3 +1,6 @@
+
+![h](https://github.com/user-attachments/assets/1ba8144f-5e39-4c36-b404-4b5a30adf0eb)
+![t](https://github.com/user-attachments/assets/49298fc8-0338-4413-98ac-cd894c817a34)
 Day-3 head,tail 
 step 1:open notepad and write the name for 40 times then save it
 Step 2:open kalilinux  and put a command ls to list it.
